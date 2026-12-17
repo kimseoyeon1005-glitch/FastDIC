@@ -1,0 +1,58 @@
+[ WARN:0@0.055] global grfmt_tiff.cpp:123 TIFF_Warning TIFFReadDirectory: Unknown field with tag 34118 (0x8546) encountered
+clean | rigid 0.3 px {'lk': 0.0011, 'net': 0.0016, 'icgn': 0.0009}
+clean | uniform strain (≈0.4 %) {'lk': 0.0014, 'net': 0.0017, 'icgn': 0.001}
+clean | uniform strain (≈2 %) {'lk': 0.0034, 'net': 0.0033, 'icgn': 0.0009}
+clean | smooth heterogeneous {'lk': 0.0096, 'net': 0.0072, 'icgn': 0.0268}
+clean | shear band {'lk': 0.0351, 'net': 0.0211, 'icgn': 0.0571}
+clean | crack (jump) {'lk': 0.0744, 'net': 0.061, 'icgn': 0.0904}
+noisy + brightness/contrast/blur | rigid 0.3 px {'lk': 0.0371, 'net': 0.0165, 'icgn': 0.0351}
+noisy + brightness/contrast/blur | uniform strain (≈0.4 %) {'lk': 0.0411, 'net': 0.0277, 'icgn': 0.034}
+noisy + brightness/contrast/blur | uniform strain (≈2 %) {'lk': 0.041, 'net': 0.0305, 'icgn': 0.0339}
+noisy + brightness/contrast/blur | smooth heterogeneous {'lk': 0.0543, 'net': 0.0403, 'icgn': 0.0786}
+noisy + brightness/contrast/blur | shear band {'lk': 0.0548, 'net': 0.0488, 'icgn': 0.0669}
+noisy + brightness/contrast/blur | crack (jump) {'lk': 0.0924, 'net': 0.0794, 'icgn': 0.109}
+[ WARN:0@54.400] global grfmt_tiff.cpp:123 TIFF_Warning TIFFReadDirectory: Unknown field with tag 34118 (0x8546) encountered
+[ WARN:0@54.482] global grfmt_tiff.cpp:123 TIFF_Warning TIFFReadDirectory: Unknown field with tag 34118 (0x8546) encountered
+crack pair 3072x2048 (SEM 1000x) {
+ "runtime_ms": {
+  "lk": 338.02870009094477,
+  "net": 574.4713000021875,
+  "icgn_gpu": 4716.229300014675,
+  "icgn_cpu_extrapolated": 38174.26800262183
+ },
+ "runtime_tracking_ms": {
+  "lk": 331.6335999406874,
+  "net": 500.3431001678109
+ },
+ "lk_frac_conf": 0.8908742268880209,
+ "net_frac_conf": 0.8860804239908854,
+ "icgn_nodes": 93873,
+ "icgn_mean_iters": 4.344497203826904,
+ "lk_vs_icgn_rms_px": 0.12005847692489624,
+ "lk_vs_icgn_median_abs_px": 0.0695953369140625,
+ "net_vs_icgn_rms_px": 0.09304453432559967,
+ "net_vs_icgn_median_abs_px": 0.05090141296386719,
+ "frac_nodes_compared": 0.30988675355911255
+}
+2500x pair 2048x1536 (SEM 2500x) {
+ "runtime_ms": {
+  "lk": 186.07090041041374,
+  "net": 297.93130001053214,
+  "icgn_gpu": 5958.600299898535,
+  "icgn_cpu_extrapolated": 48940.74599724263
+ },
+ "runtime_tracking_ms": {
+  "lk": 167.89840022101998,
+  "net": 252.0583001896739
+ },
+ "lk_frac_conf": 0.8381601969401041,
+ "net_frac_conf": 0.7444407145182291,
+ "icgn_nodes": 46065,
+ "icgn_mean_iters": 14.672289848327637,
+ "lk_vs_icgn_rms_px": 0.23359569907188416,
+ "lk_vs_icgn_median_abs_px": 0.1411762237548828,
+ "net_vs_icgn_rms_px": 0.3122367560863495,
+ "net_vs_icgn_median_abs_px": 0.1845531463623047,
+ "frac_nodes_compared": 0.07215891033411026
+}
+saved

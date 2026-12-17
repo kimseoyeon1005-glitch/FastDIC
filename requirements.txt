@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+opencv-python-headless
+pillow
+# torch>=2.4 (install the CUDA build first, see README)

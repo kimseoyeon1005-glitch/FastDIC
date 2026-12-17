@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.pyc
+.venv/
+results/*.npz
+results/real_crack_net_fallback.*

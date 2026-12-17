@@ -1,0 +1,29 @@
+[ WARN:0@2.111] global grfmt_tiff.cpp:123 TIFF_Warning TIFFReadDirectory: Unknown field with tag 34118 (0x8546) encountered
+params: 0.85 M
+step      1  loss -2.1034  |err| 0.1352  ema 0.1352 px  1s
+step    200  loss -4.9619  |err| 0.0634  ema 0.0785 px  41s
+step    400  loss -3.9251  |err| 0.1096  ema 0.0690 px  82s
+step    600  loss -2.5697  |err| 0.1407  ema 0.0605 px  123s
+step    800  loss -4.1373  |err| 0.0637  ema 0.0645 px  163s
+step   1000  loss -3.8992  |err| 0.0558  ema 0.0639 px  203s
+step   1200  loss -4.5255  |err| 0.0954  ema 0.0584 px  243s
+step   1400  loss -5.0181  |err| 0.0324  ema 0.0583 px  283s
+step   1600  loss -5.4142  |err| 0.0322  ema 0.0589 px  324s
+step   1800  loss -3.5431  |err| 0.0627  ema 0.0561 px  364s
+step   2000  loss -4.1484  |err| 0.0453  ema 0.0551 px  405s
+step   2200  loss -4.2210  |err| 0.0662  ema 0.0550 px  446s
+step   2400  loss -5.3531  |err| 0.0548  ema 0.0510 px  487s
+step   2600  loss -4.4252  |err| 0.0457  ema 0.0548 px  529s
+step   2800  loss -6.0652  |err| 0.0258  ema 0.0483 px  569s
+step   3000  loss -3.6755  |err| 0.0608  ema 0.0484 px  610s
+step   3200  loss -5.1228  |err| 0.0415  ema 0.0494 px  651s
+step   3400  loss -5.3045  |err| 0.0295  ema 0.0485 px  692s
+step   3600  loss -6.6074  |err| 0.0172  ema 0.0547 px  733s
+step   3800  loss -5.1890  |err| 0.0445  ema 0.0481 px  774s
+step   4000  loss -4.7885  |err| 0.0391  ema 0.0475 px  814s
+step   4200  loss -4.6786  |err| 0.0433  ema 0.0504 px  855s
+step   4400  loss -4.8424  |err| 0.0382  ema 0.0496 px  897s
+step   4600  loss -4.7105  |err| 0.0631  ema 0.0464 px  940s
+step   4800  loss -5.8192  |err| 0.0208  ema 0.0491 px  982s
+step   5000  loss -5.9982  |err| 0.0183  ema 0.0457 px  1023s
+done 1023.0502021312714
