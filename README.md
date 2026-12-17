@@ -2,6 +2,7 @@
 
 Submission for **Challenge 1.23 "AI-Based Displacement and Strain Measurement as a Fast Alternative to
 Digital Image Correlation"** (Saarland University), Machine Learning for Microscopy Hackathon 3, Dec 2026.
+Seoyeon Kim (KAIST), individual submission.
 
 Reference + current micrograph in → dense `u, v`, strains `εxx, εyy, εxy`, principal / von Mises strain,
 a 0–1 **confidence map** and the runtime out, in **0.25–0.6 s per 3–6 MP image on a laptop-class GPU
@@ -78,6 +79,10 @@ shear band localising in the second half, 1536×1024 px): **≈135 ms / frame**;
 * Real textures used for training come from the left 65 % of the two provided reference micrographs.
   Held-out tests use the right 35 % and unseen procedural patterns, but **no other microscope / speckle type
   has been tested**. Only two experimental pairs were available.
+* The 2500× micrograph shows the centre of the 1000× field, so part of its held-out region may overlap the
+  1000× training region; the simulated tensile test also uses a training-region texture.
+* The uncertainty cut-off in the confidence map (`s0` in `core.confidence`) was set by hand after inspecting
+  the two experimental pairs.
 * Incremental mode (frame n vs n−1 with accumulation) and the folder watcher run, but were only smoke-tested.
 
 ## Install

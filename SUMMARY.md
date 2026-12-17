@@ -1,7 +1,7 @@
 # FastDIC: physics-informed, quasi-online DIC for in-situ microscopy
 
 **Challenge 1.23 — AI-Based Displacement and Strain Measurement as a Fast Alternative to Digital Image Correlation**
-Machine Learning for Microscopy Hackathon 3 · Team: _(fill in team name / members)_ · Code: _(public link)_
+Machine Learning for Microscopy Hackathon 3 · Seoyeon Kim (KAIST), individual submission · Code: _(public link)_
 
 ## Problem
 
@@ -54,7 +54,7 @@ dashboard per frame.
 | runtime, 2048×1536 pair | 186 ms | 298 ms (252 ms tracking) | 6.0 s GPU / ≈49 s CPU |
 | measurement points | 393 k / 197 k | 393 k / 197 k | 94 k / 46 k |
 
-Synthetic numbers are on held-out textures (image regions and procedural seeds never used for training).
+Synthetic numbers are on held-out textures (image regions and procedural seeds not used for training; see the overlap caveat below).
 Sub-pixel bias stays below 0.0015 px for all three methods. On the experimental crack pair LKNet and IC-GN
 agree to 0.05 px (median) where both are confident; the crack is flagged by the confidence map and the
 fields show mode-I opening of about 0.6 µm at the image edge. In a simulated tensile test on a real
@@ -63,6 +63,7 @@ the virtual extensometer follows the imposed strain within 30 µε before and 44
 
 ![accuracy](results/bench_accuracy_noisy.png)
 ![live](results/live/frame_0020.png)
+![crack](results/real_crack_net.png)
 
 ## What the results do and do not show
 
@@ -76,6 +77,9 @@ the virtual extensometer follows the imposed strain within 30 µε before and 44
 * The predicted uncertainty ranks errors only moderately (Spearman 0.39) and is over-confident for the best
   nodes (0.010 px predicted, 0.016 px actual). Confidence should be read as a flag, not as an error bar.
 * Cracks are detected, not resolved: the jump is smeared over one window.
+* "Held-out" is weaker than it sounds: the 2500× image shows the centre of the 1000× field, so part of its
+  test region may overlap the 1000× training region, and the simulated tensile test uses a training-region texture.
+* The uncertainty cut-off in the confidence map was set by hand after inspecting the two experimental pairs.
 * Only two experimental pairs from one SEM were available and no experimental ground truth exists.
   Transfer to light microscopy and painted speckle is untested.
 
