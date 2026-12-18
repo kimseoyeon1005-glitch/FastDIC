@@ -1,7 +1,7 @@
 # FastDIC: physics-informed, quasi-online DIC for in-situ microscopy
 
 **Challenge 1.23 — AI-Based Displacement and Strain Measurement as a Fast Alternative to Digital Image Correlation**
-Machine Learning for Microscopy Hackathon 3 · Seoyeon Kim (KAIST), individual submission · Code: _(public link)_
+Machine Learning for Microscopy Hackathon 3 · Seoyeon Kim (KAIST), individual submission · Code: https://github.com/kimseoyeon1005-glitch/FastDIC
 
 ## Problem
 
